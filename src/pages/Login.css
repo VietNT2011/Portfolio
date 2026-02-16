@@ -1,0 +1,92 @@
+.login-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 3rem;
+    border: 1px solid var(--border);
+    border-radius: 2rem;
+    background: var(--accent-soft);
+}
+
+.login-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    text-align: center;
+    letter-spacing: 0.2rem;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    opacity: 0.5;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    padding: 0.8rem 0;
+    color: var(--fg);
+    font-family: inherit;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-bottom-color: var(--accent);
+}
+
+.login-button {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: var(--fg);
+    color: var(--bg);
+    border: none;
+    border-radius: 4rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.login-button:hover {
+    transform: translateY(-2px);
+    background: var(--accent);
+    color: white;
+}
+
+.toggle-button {
+    background: none;
+    border: none;
+    color: var(--fg);
+    font-size: 0.7rem;
+    cursor: pointer;
+    opacity: 0.5;
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+.toggle-button:hover {
+    opacity: 1;
+}
+
+.login-error {
+    color: #ff4d4d;
+    font-size: 0.8rem;
+    text-align: center;
+}
