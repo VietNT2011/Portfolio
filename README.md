@@ -1,9 +1,9 @@
 # Nguyễn Thanh Viết - Interactive Portfolio
 
-A premium, modern, and interactive personal portfolio website designed with "Antigravity" principles. This project features a physics-based UI, a dynamic blog system, and a secure admin dashboard.
+A premium, modern, and interactive personal portfolio website. This project features a physics-based UI, a dynamic blog system, and a secure admin dashboard.
 
-![Portfolio Preview](https://cdn.pixabay.com/photo/2016/06/25/12/48/go-pro-1478810_1280.jpg) 
-*(Note: Replace with your actual project screenshot after deployment)*
+<img width="1852" height="852" alt="image" src="https://github.com/user-attachments/assets/21a7f720-b4e5-4b4a-b3f0-e41544a29d5a" />
+
 
 ## 🚀 Key Features
 
